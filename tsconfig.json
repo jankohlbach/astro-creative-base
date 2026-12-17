@@ -9,6 +9,18 @@
   ],
   "compilerOptions": {
     "paths": {
+      "@styles/*": [
+        "./src/styles/*"
+      ],
+      "@scripts/*": [
+        "./src/scripts/*"
+      ],
+      "@i18n/*": [
+        "./src/i18n/*"
+      ],
+      "@images/*": [
+        "./src/images/*"
+      ],
       "@components/*": [
         "./src/components/*"
       ],
