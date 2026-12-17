@@ -18,12 +18,12 @@
 
   // font-sizes
   --fs-base: #{clamp-fluid(18, 24)};
-  --fs-1: #{clamp-fluid(54, 72)};
-  --fs-2: #{clamp-fluid(44, 60)};
-  --fs-3: #{clamp-fluid(38, 50)};
-  --fs-4: #{clamp-fluid(32, 42)};
-  --fs-5: #{clamp-fluid(26, 34)};
-  --fs-6: #{clamp-fluid(22, 28)};
+  --fs-1: #{clamp-fluid(44, 72)};
+  --fs-2: #{clamp-fluid(38, 58)};
+  --fs-3: #{clamp-fluid(32, 46)};
+  --fs-4: #{clamp-fluid(26, 38)};
+  --fs-5: #{clamp-fluid(22, 30)};
+  --fs-6: #{clamp-fluid(22, 30)};
 
   // font-weights
   --fw-thin: 100;
